@@ -4,14 +4,3 @@ NOTE: A lot of the GDD is in the Projects at the moment, I built it up using tha
 
 
 
-Contents
-
-1. The Player
-
-    1.1  <br>
-    1.2  <br>
-
-
-2. Items/Pickups
-3. Enemies
-4. Bosses
